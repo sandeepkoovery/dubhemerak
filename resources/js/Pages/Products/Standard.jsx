@@ -43,6 +43,46 @@ export default function Standard() {
             <Head title="Home Water Filters | Whole House Water Filtration Systems | Dubhe Richus">
                 <link rel="canonical" href="https://dubherichus.com/products/standard" />
                 <meta name="description" content="Experience the Standard Water Filter from Dubhe Richus, proudly from Kochi, Kerala. Advanced water filtration helps improve everyday home water quality for homes across Kerala and India." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "How often should the system be backwashed?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Depending on your water usage and quality, manual backwashing is typically needed every few days to keep the media clean and hygienic. The process is simple and takes only a few minutes."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Does this system remove iron and bad odour?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes, our specialized filtration media and aeration technology are specifically designed to effectively remove iron content, color, and unpleasant odors from the water source."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Is the standard series suitable for a large family?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Absolutely. The Standard series is designed for large homes (up to 3500 sq.ft.) and can handle 1500-2500 litres per day, supplying clean water to multiple taps simultaneously."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How long does the filtration media last?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "With regular backwashing, our high-quality filtration media is designed for long-term durability and can last for several years before needing replacement, depending on the raw water quality."
+                                }
+                            }
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
             <main className="pt-20">

@@ -9,16 +9,16 @@ import { Check, Droplets, Ruler, Home, Zap, ShieldCheck, ArrowRight, Filter, Set
 
 const productFaqs = [
     {
-        question: "How often should the residential system be backwashed",
-        answer: "Depending on your daily water usage and raw water parameters, a quick manual backwash is typically recommended every few days. The process is remarkably straightforward, requires no technical training and wraps up within minutes."
+        question: "How often should the residential system be backwashed?",
+        answer: "Depending on daily water usage and raw water quality, a quick manual backwash is typically recommended every few days. The process is straightforward, requires no technical training, and can be completed within minutes."
     },
     {
-        question: "Does this system completely eradicate iron content and bad Odors?",
-        answer: "Yes. Our specialized multi-stratified filtration media combined with proprietary natural aeration technology is highly effective at stripping out heavy dissolved iron, visible discoloration and sulphurous or muddy Odors."
+        question: "Does this system remove iron content and bad odors from water?",
+        answer: "The system is designed to reduce dissolved iron, visible discoloration, and unpleasant odors caused by sulphur and other contaminants. Actual results depend on the quality and characteristics of the raw inlet water."
     },
     {
         question: "How long does the filtration media last before requiring replacement?",
-        answer: "When maintained via regular backwashing cycles, our premium-grade filtration media is incredibly durable. It routinely lasts for several years before requiring a professional media refresh, depending on the contamination levels of your raw inlet water."
+        answer: "With regular backwashing and proper maintenance, the filtration media can last for several years. The actual service life depends on raw water quality, contaminant levels, water usage, and maintenance conditions."
     }
 ];
 
@@ -40,6 +40,38 @@ export default function Medium() {
             <Head title="Whole House Water Filter | Home Water Treatment in Kerala | Dubhe Richus">
                 <link rel="canonical" href="https://dubherichus.com/products/medium" />
                 <meta name="description" content="Medium Whole House Water Filters from Kerala for homes across India. Chemical free water filtration helps reduce various water impurities with no electricity and minimal maintenance." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "How often should the residential system be backwashed?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Depending on daily water usage and raw water quality, a quick manual backwash is typically recommended every few days. The process is straightforward, requires no technical training, and can be completed within minutes."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Does this system remove iron content and bad odors from water?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "The system is designed to reduce dissolved iron, visible discoloration, and unpleasant odors caused by sulphur and other contaminants. Actual results depend on the quality and characteristics of the raw inlet water."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How long does the filtration media last before requiring replacement?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "With regular backwashing and proper maintenance, the filtration media can last for several years. The actual service life depends on raw water quality, contaminant levels, water usage, and maintenance conditions."
+                                }
+                            }
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
             <main className="pt-20">

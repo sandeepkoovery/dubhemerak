@@ -28,6 +28,30 @@ export default function DubheMerak() {
             <Head title="Sewage & Wastewater Treatment Plant in Kerala - Dubhe Merak | Dubhe Richus">
                 <link rel="canonical" href="https://dubherichus.com/products/dubhemerak" />
                 <meta name="description" content="Advanced biological wastewater treatment solution in Kerala for villas, apartments, commercial buildings, and industries. Eco-friendly STP systems available across India." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "Is the Dubhe Merak STP truly Odor-free?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. Dubhe Merak systems are engineered with continuous fine-bubble aeration and advanced closed-loop Odor-mitigation systems. This guarantees a completely Odor-free, silent operation that safely coexists alongside dense residential neighbourhoods or private backyard landscapes."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What can the treated water from the STP safely be used for?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "The highly polished water output perfectly aligns with environmental safety criteria for non-potable uses. It is ideal for automated landscape irrigation, large-scale toilet flushing systems and industrial wash-downs, allowing facilities to cut fresh-water overheads by up to 85%."
+                                }
+                            }
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
             <main className="pt-20 bg-slate-50/50">

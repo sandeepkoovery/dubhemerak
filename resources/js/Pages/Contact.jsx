@@ -12,6 +12,83 @@ export default function Contact() {
             <Head title="Contact Dubhe Richus | Water Treatment Solutions in Kochi, Kerala">
                 <link rel="canonical" href="https://dubherichus.com/contact" />
                 <meta name="description" content="Get in touch with Dubhe Richus in Kochi, Kerala, for expert consultation, installation, and customer support for all your water treatment requirements across Kerala and India." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "LocalBusiness",
+                        "@id": "https://dubherichus.com/#localbusiness",
+                        "name": "Dubhe Richus",
+                        "url": "https://dubherichus.com/",
+                        "mainEntityOfPage": {
+                            "@type": "WebPage",
+                            "@id": "https://dubherichus.com/contact"
+                        },
+                        "logo": "https://dubherichus.com/images/dubhe-logo.png",
+                        "image": "https://dubherichus.com/images/contact_banner.jpeg",
+                        "description": "Dubhe Richus is a leading water treatment company in Kerala offering whole house water filters, commercial water filtration systems, sewage treatment plants (STP), effluent treatment plants (ETP), and sustainable water treatment solutions for residential, commercial, and industrial applications.",
+                        "telephone": "+91-9961122777",
+                        "email": "info@dubherichus.com",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "streetAddress": "282/20, August Nursing Home Road, Changampuzha Nagar, South Kalamassery, Edappally",
+                            "addressLocality": "Kochi",
+                            "addressRegion": "Kerala",
+                            "postalCode": "682033",
+                            "addressCountry": "IN"
+                        },
+                        "geo": {
+                            "@type": "GeoCoordinates",
+                            "latitude": 10.0411998,
+                            "longitude": 76.3224804
+                        },
+                        "hasMap": "https://maps.google.com/?q=10.0411998,76.3224804",
+                        "openingHoursSpecification": [
+                            {
+                                "@type": "OpeningHoursSpecification",
+                                "dayOfWeek": [
+                                    "Monday",
+                                    "Tuesday",
+                                    "Wednesday",
+                                    "Thursday",
+                                    "Friday",
+                                    "Saturday"
+                                ],
+                                "opens": "09:00",
+                                "closes": "18:00"
+                            }
+                        ],
+                        "areaServed": [
+                            {
+                                "@type": "City",
+                                "name": "Kochi"
+                            },
+                            {
+                                "@type": "State",
+                                "name": "Kerala"
+                            },
+                            {
+                                "@type": "Country",
+                                "name": "India"
+                            }
+                        ],
+                        "contactPoint": {
+                            "@type": "ContactPoint",
+                            "telephone": "+91-9961122777",
+                            "email": "info@dubherichus.com",
+                            "contactType": "Customer Service",
+                            "areaServed": "IN",
+                            "availableLanguage": [
+                                "English",
+                                "Malayalam"
+                            ]
+                        },
+                        "sameAs": [
+                            "https://www.facebook.com/dubherichus",
+                            "https://www.instagram.com/dubherichus",
+                            "https://www.youtube.com/@dubherichus1991"
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
 

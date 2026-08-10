@@ -28,6 +28,30 @@ export default function Bayaweaver() {
             <Head title="Automatic Water Treatment Plant in Kerala - Bayaweaver | Dubhe Richus">
                 <link rel="canonical" href="https://dubherichus.com/products/bayaweaver" />
                 <meta name="description" content="Automatic water treatment plant with AI-powered automation, self-cleaning technology, and chemical-free filtration for hospitals, industries, hotels, and commercial facilities across India." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": 'What sets Bayaweaver apart as an "intelligent" water system?',
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Bayaweaver integrates a network of smart electronic sensors with automated control valves. By continuously assessing hydraulic changes and water quality, it dictates its own self-cleaning and filtration intervals, giving you peak performance with absolutely zero manual labour."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What are the direct maintenance obligations for a Bayaweaver system?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Thanks to its advanced autonomous software architecture, manual intervention is reduced to zero. We simply recommend routine preventive inspections by our technicians to verify that the electronic arrays and mechanical valves are performing at factory specifications."
+                                }
+                            }
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
             <main className="pt-20 bg-slate-50/50">

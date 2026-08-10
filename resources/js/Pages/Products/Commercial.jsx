@@ -9,20 +9,20 @@ import { Check, Building2, Zap, ShieldCheck, ArrowRight, Factory, Settings, Wren
 
 const productFaqs = [
     {
-        question: "How are the commercial systems customized?",
-        answer: "Every commercial plant is custom-engineered based on a detailed analysis of your raw water quality, required daily capacity, and specific industry standards. We ensure the system meets your exact operational needs."
+        question: "How often should the system be backwashed?",
+        answer: "Depending on your water usage and quality, manual backwashing is typically needed every few days to keep the media clean and hygienic. The process is simple and takes only a few minutes."
     },
     {
-        question: "What is the capacity range for commercial plants?",
-        answer: "Our commercial and industrial plants are designed for high-volume demand. Capacity is customized to your requirements, ranging from several thousand to lakhs of litres per day for large institutions and industries."
+        question: "Does this system remove iron and bad odour?",
+        answer: "Yes, our specialized filtration media and aeration technology are specifically designed to effectively remove iron content, color, and unpleasant odors from the water source."
     },
     {
-        question: "Do you provide installation and maintenance services?",
-        answer: "Yes, Dubhe Richus provides end-to-end services, including site survey, custom design, installation, and ongoing maintenance support to ensure your facility has a reliable supply of clean water."
+        question: "Is the standard series suitable for a large family?",
+        answer: "Absolutely. The Standard series is designed for large homes (up to 3500 sq.ft.) and can handle 1500-2500 litres per day, supplying clean water to multiple taps simultaneously."
     },
     {
-        question: "Can the system handle extremely tough water conditions?",
-        answer: "Absolutely. Our commercial systems are built to handle high levels of iron, turbidity, and other complex impurities common in borewell and industrial water sources across South India."
+        question: "How long does the filtration media last?",
+        answer: "With regular backwashing, our high-quality filtration media is designed for long-term durability and can last for several years before needing replacement, depending on the raw water quality."
     }
 ];
 
@@ -43,6 +43,46 @@ export default function Commercial() {
             <Head title="Commercial Water Treatment Filters in Kerala | Dubhe Richus">
                 <link rel="canonical" href="https://dubherichus.com/products/commercial" />
                 <meta name="description" content="Customised commercial water treatment plants in Kerala for industries, hospitals, hotels, and large facilities. High-capacity, chemical-free solutions available across India." />
+                <script type="application/ld+json">
+                    {JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "How often should the system be backwashed?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Depending on your water usage and quality, manual backwashing is typically needed every few days to keep the media clean and hygienic. The process is simple and takes only a few minutes."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Does this system remove iron and bad odour?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes, our specialized filtration media and aeration technology are specifically designed to effectively remove iron content, color, and unpleasant odors from the water source."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Is the standard series suitable for a large family?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Absolutely. The Standard series is designed for large homes (up to 3500 sq.ft.) and can handle 1500-2500 litres per day, supplying clean water to multiple taps simultaneously."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How long does the filtration media last?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "With regular backwashing, our high-quality filtration media is designed for long-term durability and can last for several years before needing replacement, depending on the raw water quality."
+                                }
+                            }
+                        ]
+                    })}
+                </script>
             </Head>
             <Navbar />
             <main className="pt-20">
